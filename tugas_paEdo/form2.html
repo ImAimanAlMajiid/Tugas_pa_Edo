@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form2</title>
+    <link rel="stylesheet" href="../css/form2.css">
+    <style>
+        body {
+  font-family: Arial, sans-serif;
+  background-color: #f6f8fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.container {
+  background: #fff;
+  padding: 25px 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 400px;
+}
+
+h2 {
+  margin-bottom: 5px;
+  color: #222;
+}
+
+p {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+h3 {
+  margin-top: 25px;
+  color: #333;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.grup {
+  flex: 1 1 48%;
+  display: flex;
+  flex-direction: column;
+}
+
+.full {
+  flex: 1 1 100%;
+}
+
+label {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+input,
+select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+input:focus,
+select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.checkbox {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 20px;
+  margin-top: 5px;
+}
+
+.checkbox label {
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  border: none;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>event registration form</h2>
+        <p>please fill out the form to register for the event</p>
+        <form action="">
+            <div class="grup">
+                <h5>first name</h5>
+                <input type="text" placeholder="jon">
+            </div>
+            <div class="grup">
+                <h5>last name</h5>
+                <input type="text" placeholder="do">
+            </div>
+            <div class="grup full">
+                <h5>email address</h5>
+                <input type="email" placeholder="jon.do@example.com">
+            </div>
+            <div class="grup full">
+                <h5>phone address</h5>
+                <input type="tel" placeholder="38575922935">
+            </div>
+            <div class="row">
+                <div class="grup">
+                    <h5>country</h5>
+                    <select name="" id="">
+                        <option value="">select country</option>
+                        <option value="">indonesia</option>
+                        <option value="">malaysia</option>
+                        <option value="">singapure</option>
+                    </select>
+                </div>
+                <div class="grup">
+                    <h5>date of birth</h5>
+                    <input type="date" name="" id="">
+                </div>
+            </div>
+            <div class="grup full">
+                <h5>t shirt size</h5>
+                <div class="checkbox">
+                    <label for=""><input type="checkbox" name="" id="">small</label>
+                    <label for=""><input type="checkbox" name="" id="">medium</label>
+                    <label for=""><input type="checkbox" name="" id="">large</label>
+                    <label for=""><input type="checkbox" name="" id="">extra large</label>  
+                </div>
+            </div>
+            <h3>emergency contact information</h3>
+            <div class="grup full">
+                <h5>emergency contact name</h5>
+                <input type="text" placeholder="jon smit">
+            </div>
+            <div class="grup full">
+                <h5>emergency contact phone number</h5>
+                <input type="tel" placeholder="345729547">
+            </div>
+            <div class="grup full term">
+                <label for=""><input type="checkbox"> i agree to the terms and condition of this event</label>
+            </div>
+            <button type="submit"><strong>register now</strong></button>
+        </form>
+    </div>
+</body>
+</html>

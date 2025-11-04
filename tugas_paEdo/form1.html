@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form1</title>
+    <link rel="stylesheet" href="../css/form1.css">
+
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #f8f8f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 400px;
+}
+
+.container h2 {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.container p {
+    font-size: 14px;
+    color: #666;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+label {
+    display: block;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+small {
+    display: block;
+    color: #777;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+    gap: 5px;
+    margin-top: 8px;
+}
+
+.days label {
+    font-size: 14px;
+    color: #333;
+}
+
+.terms {
+    margin: 15px 0;
+    font-size: 13px;
+    padding: 30 px;
+}
+
+button {
+    width: 100%;
+    background-color: #000;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #333;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Class registration form</h2>
+        <p>please fill out the form to register for our class</p>
+        <form action="">
+            <div class="row">
+                <input type="text" placeholder="first name">
+                <input type="text" placeholder="last name">
+            </div>
+            <div class="row">
+                <input type="email" placeholder="email address">
+                <input type="tel" placeholder="phone number">
+            </div>
+            <label for="class-lvl"><strong>Class level</strong></label>
+            <select id="class-lvl" required>
+                <option value="">select your class level</option>
+                <option value="beginner">beginner</option>
+                <option value="intermediate">intermediate</option>
+                <option value="advanced">advanced</option>
+            </select>
+            <small>Please choose the appropriate level for your experience</small>
+            <div class="days">
+                <label for=""><strong>class days</strong></label>
+                <p>Please select the days you are available to attend class</p>
+                <div class="grid">
+                    <div>
+                        <label><input type="checkbox">monday</label>
+                        <label><input type="checkbox">tuesday</label>
+                        <label><input type="checkbox">wednesday</label>
+                    </div>
+                    <div>
+                        <label><input type="checkbox">thursday</label>
+                        <label><input type="checkbox">friday</label>
+                        <label><input type="checkbox">saturday</label>
+                    </div>
+                </div>
+            </div>
+            <div class="term">
+                <label for="">
+                    <input type="checkbox" required>
+                    I agree to the terms and conditions of the class registration
+                </label>
+            </div>
+            <button type="submit">Register now</button>
+        </form>
+    </div>
+</body>
+</html>
